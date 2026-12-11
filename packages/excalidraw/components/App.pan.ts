@@ -128,7 +128,7 @@ export class AppPan {
     // automatically
     app.focusContainer();
 
-    // preventing defualt while text editing messes with cursor/focus
+    // preventing default while text editing messes with cursor/focus
     if (!app.state.editingTextElement) {
       // necessary to prevent browser from scrolling the page if excalidraw
       // not full-page #4489

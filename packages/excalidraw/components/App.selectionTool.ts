@@ -971,7 +971,7 @@ export class AppSelectionTool {
           }
         }
 
-        // Snap cache *must* be synchronously popuplated before initial drag,
+        // Snap cache *must* be synchronously populated before initial drag,
         // otherwise the first drag even will not snap, causing a jump before
         // it snaps to its position if previously snapped already.
         this.app.maybeCacheVisibleGaps(event, selectedElements);

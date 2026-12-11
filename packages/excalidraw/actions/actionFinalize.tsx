@@ -431,7 +431,7 @@ export const actionFinalize = register<FormData>({
 
         selectedLinearElement: isDrawShapeTool ? null : selectedLinearElement,
       },
-      // TODO: #7348 we should not capture everything, but if we don't, it leads to incosistencies -> revisit
+      // TODO: #7348 we should not capture everything, but if we don't, it leads to inconsistencies -> revisit
       captureUpdate: shouldCommit
         ? CaptureUpdateAction.IMMEDIATELY
         : CaptureUpdateAction.NEVER,

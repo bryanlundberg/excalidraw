@@ -258,7 +258,7 @@ export const bindTextToContainer = (
     app.scene,
     app.renderEnvironment,
   );
-  // overwritting the cache with original container height so
+  // overwriting the cache with original container height so
   // it can be restored when unbind
   updateOriginalContainerCache(container.id, originalContainerHeight);
 

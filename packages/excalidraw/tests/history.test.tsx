@@ -4133,7 +4133,7 @@ describe("history", () => {
             expect.objectContaining({
               ...containerProps,
               id: container.id,
-              // we trigged unbind - bindings from non deleted to deleted cannot exist!
+              // we triggered unbind - bindings from non deleted to deleted cannot exist!
               boundElements: [],
               isDeleted: false,
             }),
@@ -4215,7 +4215,7 @@ describe("history", () => {
           elements: [
             newElementWith(h.elements[0], {
               boundElements: [{ id: remoteText.id, type: "text" }],
-              isDeleted: false, // purposefully undeleting, mimicing concurrenct update
+              isDeleted: false, // purposefully undeleting, mimicking concurrent update
             }),
             h.elements[1],
             // rebinding the container with a new text element!
@@ -4674,7 +4674,7 @@ describe("history", () => {
           }),
           expect.objectContaining({
             ...textProps,
-            // bound text got redrawn, as redraw is triggered based on container positon!
+            // bound text got redrawn, as redraw is triggered based on container position!
             id: text.id,
             containerId: container.id,
             isDeleted: false,

@@ -1923,7 +1923,7 @@ class App extends React.Component<AppProps, AppState> {
               }}
             >
               <div
-                //this is a hack that addresses isse with embedded excalidraw.com embeddable
+                //this is a hack that addresses issue with embedded excalidraw.com embeddable
                 //https://github.com/excalidraw/excalidraw/pull/6691#issuecomment-1607383938
                 /*ref={(ref) => {
                   if (!this.excalidrawContainerRef.current) {
@@ -2864,7 +2864,7 @@ class App extends React.Component<AppProps, AppState> {
           data: {
             status: "error",
             code: "ERR_OAI",
-            message: "Nothing genereated :(",
+            message: "Nothing generated :(",
           },
         });
         return;
@@ -4881,7 +4881,7 @@ class App extends React.Component<AppProps, AppState> {
       appState?: Pick<AppState, K> | null;
       collaborators?: SceneData["collaborators"];
       /**
-       *  Controls which updates should be captured by the `Store`. Captured updates are emmitted and listened to by other components, such as `History` for undo / redo purposes.
+       *  Controls which updates should be captured by the `Store`. Captured updates are emitted and listened to by other components, such as `History` for undo / redo purposes.
        *
        *  - `CaptureUpdateAction.IMMEDIATELY`: Updates are immediately undoable. Use for most local updates.
        *  - `CaptureUpdateAction.NEVER`: Updates never make it to undo/redo stack. Use for remote updates or scene initialization.
@@ -4981,7 +4981,7 @@ class App extends React.Component<AppProps, AppState> {
     // squash all deltas together, starting with a fresh new delta instance
     const aggregatedDelta = StoreDelta.squash(...deltas);
 
-    // create new instance of elements map & appState, so we don't accidentaly mutate existing ones
+    // create new instance of elements map & appState, so we don't accidentally mutate existing ones
     const nextAppState = { ...this.state };
     const nextElements = new Map(
       this.scene.getElementsMapIncludingDeleted(),
@@ -6765,7 +6765,7 @@ class App extends React.Component<AppProps, AppState> {
     // need to make sure we don't re-set the state when dragging and similar
     //
     // But, we still want to reset on pointermove in case the state is stale
-    // so we updte even for non-eligible tool types
+    // so we update even for non-eligible tool types
     if (
       this.state.newElement ||
       this.state.multiElement ||
@@ -8015,7 +8015,7 @@ class App extends React.Component<AppProps, AppState> {
   };
 
   /**
-   * pointerup may not fire in certian cases (user tabs away...), so in order
+   * pointerup may not fire in certain cases (user tabs away...), so in order
    * to properly cleanup pointerdown state, we need to fire any hanging
    * pointerup handlers manually
    */

@@ -743,7 +743,7 @@ export interface ElementsState {
   offsetLeft: number;
   selectedLinearElement: LinearElementEditor | null;
   croppingElementId: ExcalidrawElement["id"] | null;
-  // Stores the current bind mode which is detemined at various points during
+  // Stores the current bind mode which is determined at various points during
   // a drag operation (like pointer position vs bindable element) but needed
   // globally for calculating the binding strategy
   bindMode: BindMode;
